@@ -63,7 +63,7 @@ python3 phish_analyzer.py samples/phishing_sample.eml --vt
    (+30) Double extension (disguised file): Invoice_Nov2026.pdf.exe
 ```
 
-<!-- Add a screenshot of your own terminal output here: ![report](screenshots/report.png) -->
+![Example report](report.png)
 
 ## How the scoring works
 Each finding adds points (see `WEIGHTS` in the code). The total is capped at 100:
