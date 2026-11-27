@@ -1,0 +1,46 @@
+Return-Path: <bounce@mailer-secure-notify.xyz>
+Received: from mail.mailer-secure-notify.xyz (unknown [45.133.1.20])
+	by mx.google.com with ESMTP id abc123
+	for <victim@example.com>; Mon, 16 Nov 2026 09:12:44 +0000
+Authentication-Results: mx.google.com;
+	spf=fail (google.com: domain of bounce@mailer-secure-notify.xyz does not designate 45.133.1.20 as permitted sender) smtp.mailfrom=mailer-secure-notify.xyz;
+	dkim=none;
+	dmarc=fail (p=REJECT) header.from=paypal-support.com
+From: "PayPal Security" <service@paypal-support.com>
+Reply-To: "PayPal" <recovery.team2026@gmail.com>
+To: victim@example.com
+Subject: URGENT: Your account will be suspended within 24 hours
+Date: Mon, 16 Nov 2026 09:12:40 +0000
+Message-ID: <fake123@mailer-secure-notify.xyz>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY1"
+
+--BOUNDARY1
+Content-Type: multipart/alternative; boundary="BOUNDARY2"
+
+--BOUNDARY2
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+We detected unusual activity on your account. Verify your account immediately
+or your account will be suspended within 24 hours.
+Login here: http://paypa1-secure-login.xyz/verify
+--BOUNDARY2
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear Customer,</p>
+<p>We detected <b>unusual activity</b> on your account. Verify your account immediately.</p>
+<p><a href="http://paypa1-secure-login.xyz/verify">https://www.paypal.com/signin</a></p>
+<p>Or use: <a href="https://bit.ly/3xFakeLnk">Confirm your identity</a></p>
+<p>Backup: <a href="http://192.168.10.5@45.133.1.20/login.php">Secure portal</a></p>
+</body></html>
+--BOUNDARY2--
+
+--BOUNDARY1
+Content-Type: application/octet-stream; name="Invoice_Nov2026.pdf.exe"
+Content-Disposition: attachment; filename="Invoice_Nov2026.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBhIGhhcm1sZXNzIGR1bW15IGZpbGUgdXNlZCBmb3IgdGVzdGluZy4=
+--BOUNDARY1--
